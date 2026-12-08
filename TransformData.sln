@@ -9,6 +9,10 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TransformData.Core", "src\T
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TransformData.WinForms", "src\TransformData.WinForms\TransformData.WinForms.csproj", "{491F077F-4474-44BD-B80E-11B1790A62D2}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{16E10C69-1A94-4A66-B6CD-3B843F486EF7}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TransformData.Core.Tests", "tests\TransformData.Core.Tests\TransformData.Core.Tests.csproj", "{055B2089-7029-45AA-B890-A5F55D55F950}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,11 +27,16 @@ Global
 		{491F077F-4474-44BD-B80E-11B1790A62D2}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{491F077F-4474-44BD-B80E-11B1790A62D2}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{491F077F-4474-44BD-B80E-11B1790A62D2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{055B2089-7029-45AA-B890-A5F55D55F950}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{055B2089-7029-45AA-B890-A5F55D55F950}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{055B2089-7029-45AA-B890-A5F55D55F950}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{055B2089-7029-45AA-B890-A5F55D55F950}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
+		{055B2089-7029-45AA-B890-A5F55D55F950} = {16E10C69-1A94-4A66-B6CD-3B843F486EF7}
 		{540396E1-191B-4483-9FBE-704C61F4129F} = {F9BCC8C8-3867-4CD4-A4C0-DDE77D4E3366}
 		{491F077F-4474-44BD-B80E-11B1790A62D2} = {F9BCC8C8-3867-4CD4-A4C0-DDE77D4E3366}
 	EndGlobalSection
