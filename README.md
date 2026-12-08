@@ -3,8 +3,9 @@
 [![CI](https://github.com/JoseVidal-2295/TransformData/actions/workflows/ci.yml/badge.svg)](https://github.com/JoseVidal-2295/TransformData/actions/workflows/ci.yml)
 
 Small Windows utility that extracts values from large blocks of text using regular
-expressions. I use it to pull field names, attribute values and tags out of XML layouts and
-configuration files, one value per line, ready to paste into a spreadsheet or a SQL script.
+expressions. It is handy for pulling field names, attribute values and tags out of XML
+layouts and configuration files, one value per line, ready to paste into a spreadsheet or a
+SQL script.
 
 ## Features
 
